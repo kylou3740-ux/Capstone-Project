@@ -14,14 +14,6 @@
 | 6 | Video 2 — System architecture and financial logic | [https://youtu.be/cPJWzCVpPr4] | Title: [Capstone video 2]; duration: [9:28] |
 | 7 | Video 3 — Final application demonstration and recommendation | [https://youtu.be/cPJWzCVpPr4] | Title: [Capstone Vid 3]; duration: [4:54] |
 | 8 | Launch-post | https://github.com/kylou3740-ux/Capstone-Project/blob/main/FIN43900_Capstone/docs/launch-post.md |
-
-## Supporting evidence and implementation references
-
-These references help document the work but should not be mistaken for separate required deliverables.
-
-| Supporting item | Location | Purpose |
-|---|---|---|
-| AI component | https://github.com/kylou3740-ux/Capstone-Project/blob/main/FIN43900_Capstone/ai_component/client_letter.py | Identifies the generative AI implementation and `generate_letter` function |
-| Cross-component test evidence | Documents the integrated system's stress test and failure behavior |
-| Executed application output | Demonstrates that the application was executed |
-| Test files and command | Documents automated test coverage and the command used to run tests |
+| 9 | Video 1 transcript | https://github.com/kylou3740-ux/Capstone-Project/blob/main/FIN43900_Capstone/docs/video-1-script.md |
+| 10 | Video 2 transcript | https://github.com/kylou3740-ux/Capstone-Project/blob/main/FIN43900_Capstone/docs/video-2-script.md |
+| 11 | Video 3 transcript | https://github.com/kylou3740-ux/Capstone-Project/blob/main/FIN43900_Capstone/docs/video-3-script.md |
