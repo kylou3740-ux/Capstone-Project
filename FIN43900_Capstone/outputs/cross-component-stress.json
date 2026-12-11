@@ -1,0 +1,9 @@
+{
+  "base_value_per_share": 139.64321488964703,
+  "stressed_value_per_share": 106.0600910340813,
+  "valuation_change_pct": -24.0492342446461,
+  "stress_revenue_growth_pct": 0.0,
+  "stress_wacc_pct": 10.5,
+  "review_threshold_pct": 15.0,
+  "review_triggered": true
+}

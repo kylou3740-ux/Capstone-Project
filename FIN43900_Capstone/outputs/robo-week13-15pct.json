@@ -1,0 +1,19 @@
+{
+  "stocks_pct": 60.0,
+  "bonds_pct": 40.0,
+  "cash_pct": 0.0,
+  "rule": "Rule: liquidity/emergency constraints first; risk reaction and horizon cap equity at 60%.",
+  "worst_12m_pct": -24.41,
+  "worst_12m_dollars": -24414.52,
+  "worst_12m_end": "2009-02-28",
+  "max_acceptable_loss_pct": 15.0,
+  "fits_limit": false,
+  "initial_investment": 100000,
+  "largest_stock_share_pct": null,
+  "months": 432,
+  "cagr_pct": 8.885702183980726,
+  "volatility_pct": 9.38032007391957,
+  "max_drawdown_pct": -28.396982368555832,
+  "start": "1990-01-31",
+  "end": "2025-12-31"
+}
