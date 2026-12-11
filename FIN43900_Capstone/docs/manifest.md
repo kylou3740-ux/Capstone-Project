@@ -4,7 +4,7 @@
 
 ## Required submission items
 
-| # | Required item | GitHub location / URL | Verification |
+| # | Required item | GitHub location / URL | Information |
 |---:|---|---|---|
 | 1 | Final GitHub repository | https://github.com/kylou3740-ux/Capstone-Project/tree/main |
 | 2 | README and runnable application | https://github.com/kylou3740-ux/Capstone-Project/blob/main/FIN43900_Capstone/README.md | README explains setup, configuration, and how to launch the app |
