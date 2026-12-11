@@ -1,6 +1,6 @@
 # Capstone Submission Manifest
 
-**Repository URL:** [PASTE FINAL GITHUB REPOSITORY URL]  
+**Repository URL:** [(https://github.com/kylou3740-ux/Capstone-Project/tree/main )]  
 **Repository access:** [PUBLIC / PRIVATE — if private, confirm instructional team access]  
 **Final commit hash:** [PASTE FINAL COMMIT HASH]  
 **Submission date:** [DATE]
