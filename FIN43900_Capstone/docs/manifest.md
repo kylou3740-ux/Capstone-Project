@@ -6,7 +6,7 @@
 
 | # | Required item | GitHub location / URL | Verification |
 |---:|---|---|---|
-| 1 | Final GitHub repository | [REPOSITORY URL] |
+| 1 | Final GitHub repository | https://github.com/kylou3740-ux/Capstone-Project/tree/main |
 | 2 | README and runnable application | [README URL] | README explains setup, configuration, and how to launch the app |
 | 3 | Decision memo | `docs/decision-memo.md` | Final recommendation, conditions, limitations, and reversal triggers included |
 | 4 | Validation and AI-use record | `docs/validation-and-ai-use.md` | Includes validation results, AI-use disclosure, and Locked Changed-Input Record |
