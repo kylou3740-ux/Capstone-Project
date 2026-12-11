@@ -21,7 +21,7 @@ These references help document the work but should not be mistaken for separate 
 
 | Supporting item | Location | Purpose |
 |---|---|---|
-| AI component | `ai_component/client_letter.py` | Identifies the generative AI implementation and `generate_letter` function |
+| AI component | https://github.com/kylou3740-ux/Capstone-Project/blob/main/FIN43900_Capstone/ai_component/client_letter.py | Identifies the generative AI implementation and `generate_letter` function |
 | Cross-component test evidence | Documents the integrated system's stress test and failure behavior |
 | Executed application output | Demonstrates that the application was executed |
 | Test files and command | Documents automated test coverage and the command used to run tests |
